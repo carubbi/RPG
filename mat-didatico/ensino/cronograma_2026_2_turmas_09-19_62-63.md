@@ -239,44 +239,45 @@
   - **Dados:** [`tinyFN.txt`](../../dataset/tinyFN.txt).
 - **Produto/evidência:** fluxo e rede residual rastreados; compreensão dos conceitos e da implementação de Ford-Fulkerson.
 
-#### Semana 16 - T3: lançamento e marcos 1, 2 e 3 - 16 a 19/11
+#### Semana 16 - T3: lançamento e marco 1 - 16 a 19/11
 
-- **Datas:** lançamento e marcos 1 e 2 em 16/11 (seg.); marco 3 em 18/11 (qua.).
-- **Aula teórica - lançamento e marcos 1 e 2:** atribuição de um problema por grupo, com distribuição balanceada entre árvore geradora mínima, caminhos mínimos e fluxo máximo; formulação do problema, objetivo, entrada, saída e restrições; escolha e justificativa do algoritmo; representação do grafo e da instância pequena; validação da entrada e saída esperada; justificativa da complexidade de pior caso de tempo e espaço.
-- **Aula prática - marco 3:** rastreamento manual; identificação das estruturas de dados e de seus estados iniciais na algs4; operações e atualizações das estruturas; justificativa das decisões e do resultado; explicação individual de uma etapa no código algs4.
-- **Acompanhamento processual:** evidências no repositório único do grupo, com desenvolvimento também entre as aulas; validação do marco 3 antes da adaptação do marco 4.
+- **Datas:** lançamento previsto para 16/11 (seg.). Marco 1 realizado em 18/11 (qua.).
+- **Lançamento e marco 1 - formulação:** atribuição de um problema por grupo, entre árvore geradora mínima, caminhos mínimos e fluxo máximo. Formulação do objetivo, da entrada, da saída e das restrições e modelagem do problema como grafo.
+- **Acompanhamento processual:** manter as evidências de cada marco no repositório do grupo.
 - **Projeto de ensino:** 03.01 - Problema da árvore de cobertura mínima (aplicação); 03.02 - Problema do caminho mínimo (aplicação); 03.03 - Problema do fluxo máximo em redes (aplicação).
 - **Recursos:** [enunciado e marcos do T3](../trabalhos/T3.md); implementações de referência algs4 disponibilizadas para a classe e a linguagem do problema atribuído; repositório único de cada grupo; instâncias pequenas e casos de teste.
-- **Produto/evidência:** problema atribuído; formulação; representação validada; algoritmo e complexidade justificados; rastreamento manual e explicação individual registrados.
+- **Produto/evidência:** problema atribuído e formulação registrada.
 
-#### Semana 17 - T3: marcos 4 e 5 - 23 a 26/11
+#### Semana 17 - T3: marcos 2 e 3 e checagem formativa - 23 a 27/11
 
-- **Datas:** marco 4 em 23/11 (seg.); marco 5 e orientação do marco 6 em 25/11 (qua.).
-- **Aula teórica - marco 4:** adaptação e integração da implementação de referência algs4 ao problema atribuído; justificativa das alterações; dependências diretas; execução reproduzível.
-- **Aula prática - marco 5 e orientação do marco 6:** testes da instância pequena, casos-limite e impossibilidade quando aplicável; diagnóstico de divergências; análise de resultados, tempo e memória. Orientação da submissão, do `README.md` e da apresentação.
-- **Acompanhamento processual:** as evidências avançarão nos encontros e entre as aulas. O marco 6 será acompanhado em 30/11, junto da revisão para a AT3; sua conclusão e o `Accepted` serão exigidos até a apresentação em 02/12.
+- **Datas:** marco 2 em 23/11 (seg.) nas duas turmas. Na 62/63, o marco 3 começou em 23/11 e terá continuidade em 25/11 (qua.). Na 09/19, o marco 3 será acompanhado em 25/11.
+- **Marco 2 - escolha do algoritmo:** justificar a escolha e a complexidade de pior caso em tempo e espaço, representar a instância pequena e validar sua entrada e saída esperada.
+- **Aula prática de 25/11 - marco 3:** rastreamento manual das operações, estados e decisões, com explicação individual de uma etapa no código algs4. Os 15 minutos finais serão usados para orientar a apresentação de até cinco minutos por grupo e indicar a evidência esperada no marco 4. Consultar o [roteiro da apresentação](../trabalhos/T3.md#apresentações).
+- **Preparação do marco 4:** adaptar e integrar a referência algs4, incluir as dependências e executar a instância pequena validada no marco 2.
+- **Checagem formativa de 27/11 (sex.):** pelo repositório, o professor verificará se o grupo já carrega a entrada e consegue executar a instância pequena ou se registrou um bloqueio. A checagem orienta o trabalho até 30/11 e não cria prazo avaliativo.
 - **Projeto de ensino:** 03.01 - Problema da árvore de cobertura mínima (aplicação); 03.02 - Problema do caminho mínimo (aplicação); 03.03 - Problema do fluxo máximo em redes (aplicação).
 - **Recursos:** [enunciado e marcos do T3](../trabalhos/T3.md); implementações de referência algs4 disponibilizadas para a classe e a linguagem do problema atribuído; repositório único de cada grupo; instâncias pequenas e casos de teste.
-- **Produto/evidência:** implementação adaptada e integrada; testes e análise registrados.
+- **Produto/evidência:** instância validada, rastreamento manual e explicação individual, com retorno formativo sobre a implementação.
 
-#### Semana 18 - Revisão para a AT3, marco 6 e apresentação do T3 - 30/11 a 03/12
+#### Semana 18 - Revisão para a AT3, marco 4 e apresentação do T3 - 30/11 a 03/12
 
-- **Datas:** revisão para a AT3 e acompanhamento do marco 6 em 30/11 (seg.); apresentação em 02/12 (qua.).
-- **Aula teórica - revisão para a AT3 e acompanhamento do marco 6:** revisão de árvore geradora mínima, caminhos mínimos e fluxo máximo; condições de aplicação, correção e complexidade dos algoritmos; dúvidas. Acompanhamento da submissão, do `README.md`, das evidências e da preparação da apresentação no mesmo encontro.
-- **Prazo do marco 6:** o acompanhamento em 30/11 não antecipa o prazo final; o marco 6 deverá estar concluído e o `Accepted` obtido até a apresentação em 02/12.
+- **Datas:** revisão para a AT3 e marco 4 em 30/11 (seg.); entrega e apresentação em 02/12 (qua.).
+- **Aula teórica de 30/11:** 50 minutos (50% do encontro) para a revisão da AT3, com exercícios comentados de árvore geradora mínima, caminhos mínimos e fluxo máximo, com foco em aplicabilidade, correção e complexidade, e 50 minutos (50%) para o marco 4 consolidado.
+- **Marco 4 - adaptação, integração e testes:** verificar a leitura da entrada da instância pequena, a construção do grafo, a integração com a referência algs4 e a comparação entre a saída esperada e a obtida. Registrar a evidência e as pendências no repositório.
+- **Preparação para a entrega final:** concluir a documentação, registrar a evidência da submissão e obter o `Accepted` até a apresentação de 02/12.
 - **Aula prática - apresentação e entrega do T3 em 02/12:** encontro integral destinado às apresentações dos problemas únicos dos grupos, contemplando as três classes; até cinco minutos por grupo; envio do link do repositório único no AVA/Moodle até 23h59.
 - **Projeto de ensino:** 03.01 - Problema da árvore de cobertura mínima (síntese e apresentação); 03.02 - Problema do caminho mínimo (síntese e apresentação); 03.03 - Problema do fluxo máximo em redes (síntese e apresentação).
 - **Recursos:** repositórios únicos dos grupos; apresentações; evidências de submissão; rubrica da AP3 no [T3](../trabalhos/T3.md); implementações e exemplos da Unidade III.
-- **Produto/evidência:** revisão da unidade; acompanhamento do marco 6; apresentação única de cada grupo; repositório entregue; AP3 concluída.
+- **Produto/evidência:** revisão da unidade, evidência de implementação no marco 4, repositório entregue e apresentação única de cada grupo.
 
-#### Semana 19 - AT3, devolutiva da AP3 e encerramento - 07 a 09/12
+#### Semana 19 - AT3 e segunda chamada - 07 a 09/12
 
-- **Datas:** AT3 em 07/12 (seg.); devolutiva e encerramento em 09/12 (qua.).
+- **Datas:** Primeira chamada da AT3 em 07/12 (seg.) e segunda chamada em 09/12 (qua.).
 - **Aula teórica - AT3:** dez questões objetivas estilo ENADE; AVA/Moodle; árvore geradora mínima, caminhos mínimos e fluxo máximo para todos os alunos, independentemente do problema desenvolvido no T3; encontro integral; liberação posterior da nota e das justificativas.
-- **Aula prática - devolutiva da AP3 em 09/12:** devolutiva do problema único desenvolvido por cada grupo; síntese comparativa dos trabalhos das três classes; encerramento.
+- **Último encontro em 09/12 (qua.) — segunda chamada da AT3.** Para os estudantes convocados, a prova será em T4EF (17h20 às 19h) ou N4CD (21h às 22h40), com uma única aplicação por estudante. O local será divulgado no AVA/Moodle.
 - **Projeto de ensino:** 03.01 - Problema da árvore de cobertura mínima (avaliação); 03.02 - Problema do caminho mínimo (avaliação); 03.03 - Problema do fluxo máximo em redes (avaliação).
-- **Recursos:** questões da AT3; AVA/Moodle; repositórios e apresentações do T3; rubrica comum.
-- **Produto/evidência:** registro da AT3; devolutiva da AP3; encerramento.
+- **Recursos:** questões da AT3, AVA/Moodle e Safe Exam Browser na segunda chamada.
+- **Produto/evidência:** registro da AT3 na primeira ou na segunda chamada.
 
 ## 5. Avaliações e entregas
 
@@ -286,7 +287,7 @@
 - Nenhum acompanhamento exigirá conceitos-base ainda não ensinados. Os problemas poderão exigir integração, transferência e descoberta de estratégias a partir desses conhecimentos. No T3, todos os marcos começarão somente após o ensino das três classes de otimização.
 - Cada apresentação ocupará um encontro prático integral. Para aproximadamente dez grupos, serão usados 10 minutos de abertura, dez ciclos de até 5 minutos de apresentação e 1 minuto de transição, 20 minutos de avaliação e devolutiva e 10 minutos de contingência. Os materiais deverão estar previamente carregados.
 - Cada AT ocupará um encontro teórico integral e terá dez questões objetivas contextualizadas no estilo ENADE, aplicadas no AVA/Moodle. A nota e as justificativas serão liberadas somente após o encerramento.
-- No T3, cada grupo fará uma apresentação de seu problema único no encontro prático final, que reunirá trabalhos das três classes e antecederá a AT3.
+- No T3, cada grupo fará uma apresentação de seu problema único no encontro de 02/12, que reunirá trabalhos das três classes e antecederá a AT3.
 
 ### AV1
 
@@ -306,7 +307,7 @@
 
 ### AV3
 
-- **AP3/T3:** um problema, um repositório e uma apresentação por grupo; lançamento e marcos 1 e 2 em 16/11; marco 3 em 18/11; marco 4 em 23/11; marco 5 e orientação do marco 6 em 25/11; revisão para a AT3 e acompanhamento do marco 6 em 30/11; marco 6 concluído e `Accepted` obtido até a apresentação em 02/12; entrega do link até 23h59 do mesmo dia; devolutiva em 09/12.
+- **AP3/T3:** um problema, um repositório e uma apresentação por grupo. Acompanhamento e entrega conforme as semanas 16 a 18. AP3 com 4,0 pontos pelo acompanhamento e pelas evidências dos marcos 1 a 4 (1,0 ponto por marco), 2,0 pontos pela solução adaptada com `Accepted` e pelo repositório e 4,0 pontos pela apresentação.
 - **AT3:** 07/12; encontro teórico integral; dez questões objetivas estilo ENADE no AVA/Moodle.
 - **Composição:** AT 70% + AP 30%.
 - **Conteúdo:** árvore geradora mínima, caminhos mínimos e fluxo máximo.
@@ -338,7 +339,7 @@ As janelas de segunda chamada não substituem automaticamente encontros regulare
 
 **Enunciado:** [T3 — Otimização em grafos](../trabalhos/T3.md).
 
-**Função:** AP3 processual com um problema de otimização por grupo, um repositório e uma apresentação; distribuição balanceada entre MST, caminhos mínimos e fluxo máximo; seis marcos comuns iniciados após o ensino completo dos algoritmos da unidade.
+**Função:** AP3 processual com um problema de otimização por grupo, um repositório e uma apresentação. Os quatro marcos de acompanhamento começam após o ensino completo dos algoritmos da unidade.
 
 Os demais trabalhos da Unidade II serão usados como materiais complementares e não constituirão entregas avaliativas adicionais.
 

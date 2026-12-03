@@ -129,29 +129,29 @@
 **Projeto de ensino:** 03.03
 
 **Data:** 16/11/2026 (segunda-feira)
-**Conteúdo/Avaliação:** T3 único - lançamento e distribuição de um problema por grupo entre MST, caminhos mínimos e fluxo máximo, com diferença máxima de um grupo entre classes e comparação de dificuldade e esforço; acompanhamento dos marcos 1 e 2: formulação, representação e validação.
+**Conteúdo/Avaliação:** T3 único - lançamento previsto e distribuição de um problema por grupo entre MST, caminhos mínimos e fluxo máximo.
 **Projeto de ensino:** 03.01; 03.02; 03.03
 
 **Data:** 18/11/2026 (quarta-feira)
-**Conteúdo/Avaliação:** T3 único - marco 3: escolha justificada do algoritmo, condições de aplicabilidade, operação central ou invariante e análise inicial de complexidade.
+**Conteúdo/Avaliação:** T3 único - marco 1: formulação do problema, entrada, saída, restrições e modelagem.
 **Projeto de ensino:** 03.01; 03.02; 03.03
 
 **Data:** 23/11/2026 (segunda-feira)
-**Conteúdo/Avaliação:** T3 único - marco 4: adaptação e integração da implementação de referência algs4, justificativa das alterações e execução reproduzível da solução.
+**Conteúdo/Avaliação:** T3 único - marco 2: escolha do algoritmo, validação da instância pequena e análise de complexidade. Na turma 62/63, início do marco 3.
 **Projeto de ensino:** 03.01; 03.02; 03.03
 
 **Data:** 25/11/2026 (quarta-feira)
-**Conteúdo/Avaliação:** T3 único - marco 5: testes da instância pequena, casos-limite e análise de tempo e memória; orientação do marco 6 para submissão, documentação e preparação da apresentação, com conclusão até a apresentação.
+**Conteúdo/Avaliação:** T3 único - marco 3: rastreamento manual e explicação individual na 09/19 e continuidade na 62/63. Usar os 15 minutos finais para orientar a apresentação de até cinco minutos por grupo e indicar a evidência esperada no marco 4.
 **Projeto de ensino:** 03.01; 03.02; 03.03
 
 **Data:** 30/11/2026 (segunda-feira)
-**Conteúdo/Avaliação:** Revisão da AT3 por resolução comentada de problemas de MST, caminhos mínimos e fluxo máximo, incluindo aplicabilidade, correção e complexidade; acompanhamento do andamento do marco 6 do T3: submissão, documentação e preparação da apresentação.
+**Conteúdo/Avaliação:** Revisão da AT3 (50 minutos), com exercícios comentados de árvore geradora mínima, caminhos mínimos e fluxo máximo, com foco em aplicabilidade, correção e complexidade. Marco 4 consolidado (50 minutos): verificar a leitura da entrada da instância pequena, a construção do grafo, a integração com a referência algs4 e a comparação entre a saída esperada e a obtida.
 **Projeto de ensino:** 03.01; 03.02; 03.03
 
 ## Dezembro
 
 **Data:** 02/12/2026 (quarta-feira)
-**Conteúdo/Avaliação:** T3 único - apresentação única de até cinco minutos por grupo, com marco 6 concluído e Accepted obtido até a apresentação; entrega do link de um único repositório por grupo no AVA até 23h59 do mesmo dia; conclusão da AP3.
+**Conteúdo/Avaliação:** T3 único - entrega e apresentação de até cinco minutos por grupo, com `Accepted` até a apresentação e envio do link do repositório no AVA/Moodle até 23h59. AP3 com 1,0 ponto em cada um dos quatro marcos de acompanhamento, 2,0 pela solução e pelo repositório e 4,0 pela apresentação.
 **Projeto de ensino:** 03.01; 03.02; 03.03
 
 **Data:** 07/12/2026 (segunda-feira)
@@ -159,6 +159,6 @@
 **Projeto de ensino:** 03.01; 03.02; 03.03
 
 **Data:** 09/12/2026 (quarta-feira)
-**Conteúdo/Avaliação:** Devolutiva da AP3 referente ao T3 único, síntese dos resultados e encerramento da disciplina.
+**Conteúdo/Avaliação:** Último encontro, destinado à segunda chamada da AT3. Os estudantes convocados poderão fazer a prova em T4EF (17h20 às 19h) ou N4CD (21h às 22h40). O local será divulgado no AVA/Moodle.
 **Projeto de ensino:** 03.01; 03.02; 03.03
 

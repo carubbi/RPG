@@ -160,18 +160,21 @@ O acompanhamento avançará tanto nos encontros teóricos quanto nos práticos, 
 
 | Etapa | Turmas de segunda e quarta | Turmas de terça e quinta |
 | --- | --- | --- |
-| Lançamento, distribuição balanceada dos problemas e marcos 1 e 2 | 16/11 | 17/11 |
-| Marco 3: escolha do algoritmo | 18/11 | 19/11 |
-| Marco 4: adaptação e integração | 23/11 | 24/11 |
-| Marco 5: testes e análise | 25/11, com orientação do marco 6 | 26/11 |
-| Revisão para a AT3 e acompanhamento do marco 6 | 30/11 | 01/12 |
-| Conclusão do marco 6, apresentação final e entrega até 23h59 | 02/12 | 03/12 |
+| Lançamento e distribuição balanceada dos problemas | 16/11 (previsto) | 17/11 |
+| Marco 1: formulação | 18/11 | 17/11 (previsto) |
+| Marco 2: escolha do algoritmo e validação da instância | 23/11 | 17/11 (previsto) |
+| Marco 3: rastreamento manual | 25/11, com início em 23/11 na 62/63 e orientação da apresentação em 25/11 | 19/11 (previsto); acompanhamento e orientação da apresentação em 26/11 |
+| Marco 4: adaptação da referência algs4 e testes | 30/11, com checagem formativa em 27/11 | 01/12, com checagem formativa em 27/11 |
+| Revisão para a AT3 | 30/11, 50 minutos para revisão e 50 para o marco 4 | 01/12, 50 minutos para revisão e 50 para o marco 4 |
+| Apresentação e entrega até 23h59 | 02/12 | 03/12 |
 | AT3 | 07/12 | 08/12 |
-| Devolutiva da AP3 e encerramento | 09/12 | Não se aplica |
+| Segunda chamada da AT3 | 09/12, no lugar do último encontro | 09/12, fora dos dias regulares |
 
-Cada grupo terá um único repositório público e autocontido e realizará uma única apresentação de até 5 minutos. O `Accepted` e a conclusão do marco 6 serão exigidos até a apresentação final; o link do repositório deverá ser enviado ao AVA/Moodle até 23h59 desse mesmo dia. A orientação do marco 6 e seu acompanhamento no encontro compartilhado com a revisão para a AT3, em 30/11 ou 01/12, não anteciparão esse prazo.
+Em 09/12, os estudantes convocados de todas as turmas poderão fazer a segunda chamada da AT3 em T4EF (17h20 às 19h) ou N4CD (21h às 22h40).
 
-A AP3 manterá 4,0 pontos pelo acompanhamento dos seis marcos, 2,0 pontos pela solução adaptada com `Accepted` e pelo repositório e 4,0 pontos pela apresentação. A AV3 manterá a ponderação de 70% para a AT3 e 30% para a AP3. As regras detalhadas constam no [T3](../trabalhos/T3.md).
+Cada grupo terá um único repositório público e autocontido e realizará uma única apresentação de até 5 minutos. O `Accepted` e a conclusão da etapa final serão exigidos até a apresentação. O link do repositório deverá ser enviado ao AVA/Moodle até 23h59 desse dia.
+
+A AP3 manterá 4,0 pontos pelo acompanhamento e pelas evidências (1,0 ponto por marco de 1 a 4), 2,0 pontos pela solução adaptada com `Accepted` e pelo repositório e 4,0 pontos pela apresentação. A AV3 manterá a ponderação de 70% para a AT3 e 30% para a AP3. As regras detalhadas constam no [T3](../trabalhos/T3.md).
 
 ## Classes de otimização do T3
 
@@ -201,16 +204,16 @@ Antes da distribuição, os problemas deverão ser selecionados comparando esfor
 
 ## Progressão do T3
 
-Os seis marcos serão comuns a todos os grupos e aplicados ao único problema atribuído:
+Todas as turmas seguem quatro marcos de acompanhamento.
 
-1. Formulação: problema, entrada, saída, restrições, modelagem e instância pequena.
-2. Representação e validação: estrutura computacional, instância representada e resultado esperado.
-3. Escolha do algoritmo: justificativa, condições de aplicabilidade, operação ou propriedade central e complexidade.
-4. Adaptação e integração: implementação de referência, alterações justificadas, dependências e execução reproduzível.
-5. Testes e análise: instância pequena, casos-limite, diagnóstico de divergências e complexidade de tempo e memória.
-6. Submissão e comunicação: `Accepted`, `README.md`, evidência da submissão e preparação da apresentação.
+1. Formulação: problema, entrada, saída, restrições e modelagem.
+2. Escolha do algoritmo: justificativa, complexidade, representação da instância pequena e validação da entrada e da saída esperada.
+3. Rastreamento manual: estruturas de dados e estados iniciais, operações, decisões, resultado e explicação individual de uma etapa no código algs4.
+4. Adaptação, integração e testes: leitura da entrada, integração da referência algs4, dependências e execução reproduzível da instância pequena. Registrar os testes aplicáveis no repositório final.
 
-- Os marcos 1 e 2 começarão em 16/11 ou 17/11, somente após o ensino completo das três famílias algorítmicas; o marco 3 será acompanhado em 18/11 ou 19/11.
+A entrega e a apresentação encerram o T3. Finalizar o `README.md` e registrar a evidência do `Accepted` no repositório.
+
+- O lançamento e o acompanhamento começam após o ensino completo das três famílias de algoritmos.
 - `FlowEdge` e `FlowNetwork` serão apresentados após os conceitos fundamentais de fluxo máximo, durante o ensino da família e antes do lançamento do T3.
-- Os grupos manterão evidências progressivas no repositório durante os encontros teóricos e práticos de acompanhamento e entre as aulas. O marco 6 será acompanhado junto da revisão para a AT3 em 30/11 ou 01/12 e concluído até a apresentação final.
+- Os grupos manterão evidências progressivas no repositório durante e entre as aulas. As datas de cada turma constam no quadro da seção Desenvolvimento e avaliação do T3.
 

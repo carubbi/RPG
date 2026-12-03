@@ -278,10 +278,11 @@ O T3 tem um problema por grupo, distribuído entre árvore geradora mínima, cam
 - **Recursos:** repositórios únicos dos grupos; apresentações; evidências de submissão; rubrica da AP3 no [T3](../trabalhos/T3.md); implementações e exemplos da Unidade III.
 - **Produto/evidência:** revisão da unidade, evidência de implementação no marco 4, repositório entregue e apresentação única de cada grupo.
 
-#### Semana 19 - AT3 - 08/12
+#### Semana 19 - AT3 e segunda chamada - 08 a 09/12
 
-- **Datas:** AT3 em 08/12 (ter.); não há encontro de quinta-feira dentro do período letivo.
+- **Datas:** primeira chamada da AT3 em 08/12 (ter.). Não há encontro de quinta-feira dentro do período letivo.
 - **Aula teórica - AT3:** dez questões objetivas estilo ENADE; AVA/Moodle; árvore geradora mínima, caminhos mínimos e fluxo máximo para todos os alunos, independentemente do problema desenvolvido no T3; encontro integral; liberação posterior da nota e das justificativas.
+- **Segunda chamada da AT3 em 09/12 (qua.).** A prova ocorre fora dos dias regulares das turmas 16/17 e 30/31. Os estudantes convocados poderão fazer a prova em T4EF (17h20 às 19h) ou N4CD (21h às 22h40), com uma única aplicação por estudante. O local será divulgado no AVA/Moodle.
 - **Projeto de ensino:** 03.01 - Problema da árvore de cobertura mínima (avaliação); 03.02 - Problema do caminho mínimo (avaliação); 03.03 - Problema do fluxo máximo em redes (avaliação).
 - **Recursos:** questões da AT3; AVA/Moodle.
 - **Produto/evidência:** registro da AT3; encerramento.
